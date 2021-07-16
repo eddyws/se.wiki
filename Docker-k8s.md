@@ -20,6 +20,7 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
 
 ***
 ### Sample Project 수행
+* Reference : https://www.yalco.kr/36_docker/
 * Sample Project workspace 생성 : C:\Users\(계정)\ 아래에 se 폴더 생성 
 * workspace에서 Clone
   * `git clone https://gitlab.com/yalco/practice-docker.git`
