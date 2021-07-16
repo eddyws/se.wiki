@@ -38,9 +38,9 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
     * -p 8080:8080 : 앞의 포트 번호가 container의 포트 번호, 뒤의 포트 번호가 현재 실행되는 PC 포트 번호(여러 container를 다른 포트로 실행 시 뒤의 포트만 변경)
     * powershell에서 실행 시 `$(pwd)` 대신 `{pwd}`로 사용
   * http://127.0.0.1:8080/ 접속 시 http-server가 실행중임을 확인할 수 있음
-* Docker Container 모두 중지 : docker stop $(docker ps -aq)
-* Docker Container 모두 삭제 : docker rm $(docker ps -aq)
-* Docker Image 모두 삭제 : docker image prune -a
+* Docker Container 모두 중지 : `docker stop $(docker ps -aq)`
+* Docker Container 모두 삭제 : `docker rm $(docker ps -aq)`
+* Docker Image 모두 삭제 : `docker image prune -a`
 
 ***
 ### 개념
