@@ -50,6 +50,9 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
     * Dockerfile에 지정한 명령어들이 실행됨(mysql iamge를 base로 mysql config 지정하고 미리 작성된 script들을 복사)
     * 최초 실행 시 미리 pull 받은 mysql image가 없기 때문에 docker hub에서 pull 받음
    * `docker run --name database-con -p 3306:3306 database-img`
+  * MySQL Client로 접속해서 동작 확인
+  * `docker run --name database-con -p 3306:3306 -d database-img`
+    ** -d 명령어도 background에서 daemon으로 실행되도록 할 수 있다.
 
 ***
 ### 개념
