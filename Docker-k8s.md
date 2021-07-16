@@ -12,16 +12,21 @@ Local OS : Windows 10
   * 'Close and restart' 클릭
 
 * Docker 설치 확인
-  * Command 에서 docker --version 입력하여 버전 출력되는지 확인
+  * Command 에서 `docker --version` 입력하여 버전 출력되는지 확인
     * 출력 메시지 : Docker version 20.10.7 build f0df350
+***
+### Trouble Shooting
+1. 최초 설치 후 docker ps, docker run 명령 시 아래 에러 발생
+* `error during connect: This error may indicate that the docker daemon is not running.: Get "http://%2F%2F.%2Fpipe%2Fdocker_engine/v1.24/images/json": open //./pipe/docker_engine: The system cannot find the file specified.`
 ***
 Docker 명령어 : https://www.yalco.kr/36_docker/
 ***
 ### Sample Project 수행
  * Sample Project workspace 생성 : C:\Users\(계정)\ 아래에 se 폴더 생성 
- * workspace에서 Clone : git clone https://gitlab.com/yalco/practice-docker.git
+ * workspace에서 Clone
+   * `git clone https://gitlab.com/yalco/practice-docker.git`
  * VS Code 실행, workspace 지정 : File - Open Folder
  * front end 실행
-   * command에서 front end 경로(.\se\practice-docker\frontend)로 이동하여 docker run -it node 명령어 실행
+   * command에서 front end 경로(.\se\practice-docker\frontend)로 이동하여 `docker run -it node` 명령어 실행
 
 
