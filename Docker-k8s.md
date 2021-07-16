@@ -26,7 +26,6 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
   * Windows PowerShell 관리자 권한으로 실행 후 아래 명령어 실행
   * `Enable-WindowsOptionalFeature -Online -FeatureName $("Microsoft-Hyper-V","Containers") -All`
   * PC 재시작
-  * 참고 : https://github.com/docker/for-win/issues/1825#issuecomment-433719346, https://lsjsj92.tistory.com/527
 
 
 ***
