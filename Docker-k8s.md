@@ -33,8 +33,8 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
 * Docker Run : Command에서  front end 경로(.\se\practice-docker\frontend)로 이동하여 아래 명령어 실행
   * `docker run --name frontend-con -v $(pwd):/home/node/app -p 8080:8080 frontend-img`
     * 'frontend-img' docker image를 사용하여 'frontend-con' 라는 이름의 docker container를 실행함
-
-
+    * `-v $(pwd):/home/node/app` : 현재 위치의 파일들을 container 내부의 /home/node/app 경로와 연결
+    * -p 8080:8080 : 앞의 포트 번호가 container의 포트 번호, 뒤의 포트 번호가 현재 실행되는 PC 포트 번호(여러 container를 다른 포트로 실행 시 뒤의 포트만 변경)
 
 ***
 ### 개념
