@@ -31,7 +31,7 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
   * `docker build -t frontend-img .`
     * frontend-img 라는 이름으로 .\se\practice-docker\frontend 경로의 Dockerfile을 build하여 Image 생성하는 것
     * Dockerfile에 지정한 명령어들이 실행됨(앞서 pull 받은 node iamge를 base로 http-server를 추가했고, 이미지의 홈 디렉토리, 실행(run) 시 http-server가 실행되도록 명령어가 정의되어 있음   
-* Docker Run : Command에서  front end 경로(.\se\practice-docker\frontend)로 이동하여 아래 명령어 실행
+* Docker Run(frontend) : Command에서 frontend 경로(.\se\practice-docker\frontend)로 이동하여 아래 명령어 실행
   * `docker run --name frontend-con -v $(pwd):/home/node/app -p 8080:8080 frontend-img`
     * 'frontend-img' docker image를 사용하여 'frontend-con' 라는 이름의 docker container를 실행함
     * `-v $(pwd):/home/node/app` : 현재 위치의 파일들을 container 내부의 /home/node/app 경로와 연결
@@ -41,6 +41,13 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
 * Docker Container 모두 중지 : `docker stop $(docker ps -aq)`
 * Docker Container 모두 삭제 : `docker rm $(docker ps -aq)`
 * Docker Image 모두 삭제 : `docker image prune -a`
+
+* database 부분 실습 : Command에서 database 경로(.\se\practice-docker\database)로 이동하여 아래 명령어 실행
+   * `docker build -t database-img .`
+    * database-img 라는 이름으로 .\se\practice-docker\database 경로의 Dockerfile을 build하여 Image 생성하는 것
+    * Dockerfile에 지정한 명령어들이 실행됨(mysql iamge를 base로 mysql config 지정하고 미리 작성된 script들을 복사)
+    * 최초 실행 시 미리 pull 받은 mysql image가 없기 때문에 docker hub에서 pull 받음
+   * `docker run --name database-con -p 3306:3306 database-img`
 
 ***
 ### 개념
