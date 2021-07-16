@@ -1,4 +1,5 @@
 Local OS : Windows 10
+
 Docker 설치 경로 : C:\Program Files\Docker\Docker
 
 ***
@@ -20,8 +21,14 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
 ***
 ### Trouble Shooting
 1. 최초 설치 후 docker ps, docker run 명령 시 아래 에러 발생
-* `error during connect: This error may indicate that the docker daemon is not running.: Get "http://%2F%2F.%2Fpipe%2Fdocker_engine/v1.24/images/json": open //./pipe/docker_engine: The system cannot find the file specified.`
-* 조치 :
+* 에러 : `error during connect: This error may indicate that the docker daemon is not running.: Get "http://%2F%2F.%2Fpipe%2Fdocker_engine/v1.24/images/json": open //./pipe/docker_engine: The system cannot find the file specified.`
+* 조치
+  * Command 창에서 Docker cli 경로로 이동(`cd "C:\Program Files\Docker\Docker"`) 후 SwitchDaemon 수행(`DockerCli.exe -SwitchDaemon`)
+  * 수행 결과 아래와 같이 에러 메시지 표시, 'Use Hyper-V' 클릭
+  * `Install WSL using this PowerShell script (in an administrative PowerShell) and restart your computer before using Docker Desktop:
+Enable-WindowsOptionalFeature -Online -FeatureName $("VirtualMachinePlatform", "Microsoft-Windows-Subsystem-Linux")`
+
+
 ***
 Docker 명령어 : https://www.yalco.kr/36_docker/
 ***
