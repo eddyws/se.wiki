@@ -40,8 +40,9 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
   * http://127.0.0.1:8080/ 접속 시 http-server가 실행중임을 확인할 수 있음
 * Docker Container 모두 중지 : `docker stop $(docker ps -aq)`
 * Docker Container 모두 삭제 : `docker rm $(docker ps -aq)`
-* Docker Container 지정 삭제 : `docker rm container-id`
 * Docker Image 모두 삭제 : `docker image prune -a`
+* Docker Container 지정 삭제 : `docker rm {container-id}`
+* Docker Image 지정 삭제 : `docker rmi {iamge-id}`
 
 * database 부분 실습 : Command에서 database 경로(.\se\practice-docker\database)로 이동하여 아래 명령어 실행
    * `docker build -t database-img .`
