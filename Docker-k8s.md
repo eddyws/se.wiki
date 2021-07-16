@@ -27,6 +27,8 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
   * 수행 결과 아래와 같이 에러 메시지 표시, 'Use Hyper-V' 클릭
   * `Install WSL using this PowerShell script (in an administrative PowerShell) and restart your computer before using Docker Desktop:
 Enable-WindowsOptionalFeature -Online -FeatureName $("VirtualMachinePlatform", "Microsoft-Windows-Subsystem-Linux")`
+  * Power Shell에서 아래 명령어 실행
+  * `Enable-WindowsOptionalFeature -Online -FeatureName $("Microsoft-Hyper-V","Containers") -All`
   * 참고 : https://github.com/docker/for-win/issues/1825#issuecomment-433719346, https://lsjsj92.tistory.com/527
 
 
