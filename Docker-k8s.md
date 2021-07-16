@@ -53,6 +53,10 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
   * MySQL Client로 접속해서 동작 확인
   * `docker run --name database-con -p 3306:3306 -d database-img`
     ** -d 명령어도 background에서 daemon으로 실행되도록 할 수 있다.
+* backend 부분도 동일한 방식으로 진행 가능
+* docker-compose
+  * backend, database, frontend 각각의 docker container를 만들고 각 docker container 간의 연결이 가능하도록 미리 구성해두는 거시적인 설계도
+* Linux에서 실습할 때는 `sudo apt-get docker`, `sudo apt-get docker-compose`로 설치하고, sudo docker-compose up 이후에 작업하면됨
 
 ***
 ### 개념
