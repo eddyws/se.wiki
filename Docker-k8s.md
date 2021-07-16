@@ -46,5 +46,8 @@ Docker 명령어 : https://www.yalco.kr/36_docker/
  * VS Code 실행, workspace 지정 : File - Open Folder
  * front end 실행
    * command에서 front end 경로(.\se\practice-docker\frontend)로 이동하여 `docker run -it node` 명령어 실행
+   * docker hub에서 가져와서 실행한 것
 
-
+***
+* node 처럼 library 최초 실행(`docker run -it node`) 시 docker hub에서 pull 받아서 local에 node container를 만든다.
+* *그리고 다음 실행부터는 이미 node container가 있으므로 다시 pull 받지 않고 local의 node  conatiner를 사용함
