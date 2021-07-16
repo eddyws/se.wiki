@@ -20,16 +20,20 @@ Docker 설치 경로 : C:\Program Files\Docker\Docker
 
 ***
 ### Sample Project 수행
- * Sample Project workspace 생성 : C:\Users\(계정)\ 아래에 se 폴더 생성 
- * workspace에서 Clone
-   * `git clone https://gitlab.com/yalco/practice-docker.git`
- * VS Code 실행, workspace 지정 : File - Open Folder
- * command에서 `docker run -it node` 명령어 실행
-   * node cli가 실행됨
-   * docker hub에서 가져와서 실행한 것
- * command에서 front end 경로(.\se\practice-docker\frontend)로 이동하여 `docker build -t frontend-img .`
-   * frontend-img 라는 이름으로 .\se\practice-docker\frontend 경로의 Dockerfile을 build 하는 것
-   * Dockerfile에 지정한 명령어들이 실행됨(앞서 pull 받은 node iamge를 base로 http-server를 추가했고, 이미지의 홈 디렉토리, 실행(run) 시 http-server가 실행되도록 명령어가 정의되어 있음   
+* Sample Project workspace 생성 : C:\Users\(계정)\ 아래에 se 폴더 생성 
+* workspace에서 Clone
+  * `git clone https://gitlab.com/yalco/practice-docker.git`
+* VS Code 실행, workspace 지정 : File - Open Folder
+* Docker Image Pull : command에서 `docker run -it node` 명령어 실행
+  * docker hub에서 가져와서 node cli가 실행됨(local에 image가 없으면 hub에서 받아옴)
+* Docker Build: command에서 front end 경로(.\se\practice-docker\frontend)로 이동하여 아래 명령어 실행
+  * `docker build -t frontend-img .`
+    * frontend-img 라는 이름으로 .\se\practice-docker\frontend 경로의 Dockerfile을 build하여 Image 생성하는 것
+    * Dockerfile에 지정한 명령어들이 실행됨(앞서 pull 받은 node iamge를 base로 http-server를 추가했고, 이미지의 홈 디렉토리, 실행(run) 시 http-server가 실행되도록 명령어가 정의되어 있음   
+* Docker Run : Command에서  front end 경로(.\se\practice-docker\frontend)로 이동하여 아래 명령어 실행
+  * `docker run --name frontend-con -v $(pwd):/home/node/app -p 8080:8080 frontend-img`
+    * 'frontend-img' docker image를 사용하여 'frontend-con' 라는 이름의 docker container를 실행함
+
 
 
 ***
