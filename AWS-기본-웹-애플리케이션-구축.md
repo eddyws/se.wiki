@@ -4,10 +4,14 @@ index.html 생성
 
 index.html zip 파일로 생성
 
-Amplfy Console 접속 : https://us-west-2.console.aws.amazon.com/amplify/home?region=us-west-2#/
+AWS Amplify Console 접속 : https://us-west-2.console.aws.amazon.com/amplify/home?region=us-west-2#/
 
 Get started - Deliver - Get started 선택 - deploy witout git provider - zip 파일 drag and drop
 
 아래 링크에서 확인 가능
 
 https://dev9659.ddvdxkyqvnx2y.amplifyapp.com
+
+AWS Amplify Console - 도메인 관리 - identity10.com 연결
+* 바로 적용되진 않음
+   * `We validated that the CNAME record exists in your DNS file. We will now verify ownership of the domain. If this takes longer than 8 hours, please create an issue in our GitHub issue tracker.`
