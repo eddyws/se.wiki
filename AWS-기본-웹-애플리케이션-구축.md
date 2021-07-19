@@ -15,3 +15,4 @@ https://dev9659.ddvdxkyqvnx2y.amplifyapp.com
 AWS Amplify Console - 도메인 관리 - identity10.com 연결
 * 바로 적용되진 않음
    * `We validated that the CNAME record exists in your DNS file. We will now verify ownership of the domain. If this takes longer than 8 hours, please create an issue in our GitHub issue tracker.`
+* root domain은 https://identity10.com 이고 하위 도메인으로 https://identity10.com/dev9659 연결했는데 내일 동작하는지 확인!
